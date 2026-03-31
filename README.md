@@ -1,20 +1,61 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# Academy of Tuition | Premium Educational Excellence
 
-# Run and deploy your AI Studio app
+![Academy Logo](/public/favicon.png)
 
-This contains everything you need to run your app locally.
+High-performance education hub in Harrow, specializing in 11+ Preparation, SATs, and GCSE Mastery. Built with a "Mobile-First, Results-Driven" philosophy.
 
-View your app in AI Studio: https://ai.studio/apps/318c2ae3-dbc2-4b0e-8ee4-ea93d1de1793
+## 🚀 Key Features
 
-## Run Locally
+- **Multi-Page Architecture**: High-fidelity landing pages for specialized programs.
+- **11+ Preparation**: Comprehensive CEM/GL framework targeting top Grammar School placement.
+- **GCSE Mastery**: Grade 9 focused intensive 3-hour cycles for Science and Maths.
+- **AI Concierge**: Integrated autonomous tutoring and enrollment assistant.
+- **Parent Portal**: Real-time student progress tracking, scheduling, and payment mocks.
+- **Responsive Design**: Premium, consistent user experience across mobile, tablet, and desktop.
+- **Registration Flow**: Streamlined baseline diagnostic assessment booking at `/registry`.
 
-**Prerequisites:**  Node.js
+## 🛠️ Tech Stack
 
+- **Core**: Vite & React 18
+- **Language**: TypeScript
+- **Styling**: Tailwind CSS (Custom Design System)
+- **Animations**: Framer Motion
+- **Icons**: Lucide React
+- **Routing**: React Router v6
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## 📦 Getting Started
+
+### Prerequisites
+
+- Node.js (v18+)
+- npm
+
+### Installation
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/scalaritsolutions/academy_of_tuition.git
+   ```
+
+2. Install dependencies:
+   ```bash
+   npm install
+   ```
+
+3. Run the development server:
+   ```bash
+   npm run dev
+   ```
+
+## 📐 Project Structure
+
+```
+src/
+├── components/     # UI Components & Page Views
+├── data/           # Mock data and FAQ info
+├── lib/            # Utility functions (cn, etc.)
+└── main.tsx        # Application Entry
+```
+
+---
+*Developed with excellence in Harrow. © 2023 Academy of Tuition.*
